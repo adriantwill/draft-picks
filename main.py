@@ -1,4 +1,5 @@
 import json
+from collections import deque
 from typing import Any
 
 import numpy as np
@@ -30,6 +31,19 @@ def train_table() -> list[dict[str, Any]]:
         team_pos_count = np.zeros((4, draft["teams"]))
         merged_year = merged.loc[merged["year"] == int(draft["season"])]
         merged_year = merged_year.sort_values("AVG")
+
+        qb_list = deque(merged_year[merged_year["position"] == "QB"]["AVG"].to_list())
+        wr_list = deque(
+            merged_year[merged_year["position"] == "WR"]["position"].to_list()
+        )
+        rb_list = deque(
+            merged_year[merged_year["position"] == "RB"]["position"].to_list()
+        )
+        te_list = deque(
+            merged_year[merged_year["position"] == "TE"]["position"].to_list()
+        )
+        position_lists = {"QB": qb_list, "WR": wr_list, "RB": rb_list, "TE": te_list}
+        # create a deque of qbs and pop each time one is taken
         for pick in draft["picks"]:
             row: dict[str, Any] = dict(pick)
             row["team_count"] = draft["teams"]
@@ -38,9 +52,7 @@ def train_table() -> list[dict[str, Any]]:
             row["is_rb"] = 1 if pick["player_position"] == "RB" else 0
             row["is_wr"] = 1 if pick["player_position"] == "WR" else 0
             row["is_te"] = 1 if pick["player_position"] == "TE" else 0
-            merged_year = merged_year.drop(
-                merged_year[merged_year["player_id"] == pick["player_id"]].index
-            )
+            position_lists[pick["player_position"]].popleft()
             row["my_qb_picked"] = int(team_pos_count[0][pick["roster_id"] - 1])
             row["my_rb_picked"] = int(team_pos_count[1][pick["roster_id"] - 1])
             row["my_wr_picked"] = int(team_pos_count[2][pick["roster_id"] - 1])
@@ -107,12 +119,11 @@ def train_table() -> list[dict[str, Any]]:
             ][pick["roster_id"] - 1]
             if pd.isna(row["mean_drafted_starter_points_z"]):
                 print(draft)
+                continue
             team_pos_count[pos_to_num[pick["player_position"]]][
                 pick["roster_id"] - 1
             ] += 1
-            if not pick["adp"]:
-                print("no adp")
-            else:
+            if pick["adp"]:
                 row["pos_gap"] = (
                     row[f"next_best_{pick['player_position'].lower()}"] - pick["adp"]
                 )
