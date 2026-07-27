@@ -81,7 +81,11 @@ def bfs_leagues():
                             bad_league_response = True
                             continue
                         req_count += 1
-                        if week_one_matchups and week_one_matchups[0].get("players"):
+                        if week_one_matchups and any(
+                            starter != "0"
+                            for matchup in week_one_matchups
+                            for starter in (matchup.get("starters") or [])
+                        ):
                             good_drafts.add(draft_id)
                             print(draft_id)
                     users = sleeper_get(
@@ -130,7 +134,11 @@ def is_target_league(league):
         and league.get("status") in {"in_season", "complete"}
         and league.get("draft_id") is not None
         and settings.get("best_ball") == 0
-        and settings.get("last_scored_leg") >= 16
+        and (
+            settings.get("last_scored_leg") >= 16
+            if int(league.get("season")) < 2021
+            else settings.get("last_scored_leg") >= 17
+        )
         and settings.get("type") == 0
         and settings.get("start_week") == 1
         and rec is not None

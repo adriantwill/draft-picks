@@ -103,7 +103,7 @@ Duke Johnson Jr.,101.3,RB,2017,dukejohnson,2382
 LeGarrette Blount,101.3,RB,2017,legarretteblount,730
 Hunter Henry,101.3,TE,2017,hunterhenry,3214
 Dak Prescott,104.7,QB,2017,dakprescott,3294
-Robert Kelley,104.7,RB,2017,robertkelley,
+Rob Kelley,104.7,RB,2017,robkelley,3657
 Matthew Stafford,106.0,QB,2017,matthewstafford,421
 Adam Thielen,107.7,WR,2017,adamthielen,1689
 John Brown,108.3,WR,2017,johnbrown,2238
@@ -186,7 +186,7 @@ J.J. Nelson,196.7,WR,2017,jjnelson,2462
 Jared Goff,196.7,QB,2017,jaredgoff,3163
 Allen Hurns,197.0,WR,2017,allenhurns,1984
 Danny Amendola,197.0,WR,2017,dannyamendola,491
-Marqise,199.3,WR,2017,marqise,
+Marqise Lee,199.3,WR,2017,marqiselee,1987
 Breshad Perriman,200.0,WR,2017,breshadperriman,2331
 DeShone Kizer,201.0,QB,2017,deshonekizer,4026
 Devin Funchess,202.7,WR,2017,devinfunchess,
@@ -253,7 +253,7 @@ Brandon Coleman,254.5,WR,2017,brandoncoleman,2196
 Eli Rogers,274.7,WR,2017,elirogers,2980
 Tony Romo,195.0,QB,2017,tonyromo,142
 Orleans Darkwa,276.7,RB,2017,orleansdarkwa,1819
-Kyle Juszczyk,277.0,RB,2017,kylejuszczyk,
+Kyle Juszczyk,277.0,RB,2017,kylejuszczyk,1379
 Patrick Mahomes II,277.7,QB,2017,patrickmahomes,4046
 Paxton Lynch,260.0,QB,2017,paxtonlynch,3170
 Kasen Williams,263.5,WR,2017,kasenwilliams,2611
@@ -319,12 +319,12 @@ Corey Clement,309.0,RB,2017,coreyclement,4651
 A.J. Derby,345.0,TE,2017,ajderby,2503
 C.J. Spiller,323.0,RB,2017,cjspiller,507
 Andre Holmes,338.5,WR,2017,andreholmes,940
-Mike Tolbert,314.0,RB,2017,miketolbert,
+Mike Tolbert,314.0,RB,2017,miketolbert,182
 Alfred Blue,319.0,RB,2017,alfredblue,1944
 Cameron Artis-Payne,317.0,RB,2017,cameronartispayne,2477
 Matt Asiata,318.0,RB,2017,mattasiata,936
 Brian Quick,322.0,WR,2017,brianquick,1208
-Will,323.0,TE,2017,will,
+Will Tye,323.0,TE,2017,willtye,3043
 Alex Collins,337.0,RB,2017,alexcollins,3327
 Travaris Cadet,338.0,RB,2017,travariscadet,1185
 Richard Rodgers,339.0,TE,2017,richardrodgers,2146
@@ -420,7 +420,7 @@ Carlos Hyde,60.0,RB,2018,carloshyde,2257
 Marquise Goodwin,60.7,WR,2018,marquisegoodwin,1346
 Russell Wilson,60.7,QB,2018,russellwilson,1234
 Corey Davis,62.0,WR,2018,coreydavis,4036
-Greg lsen,63.0,TE,2018,greglsen,
+Greg Olsen,63.0,TE,2018,gregolsen,58
 Rex Burkhead,63.3,RB,2018,rexburkhead,1387
 Tevin Coleman,63.3,RB,2018,tevincoleman,2378
 Tom Brady,65.7,QB,2018,tombrady,167
@@ -459,7 +459,7 @@ Kirk Cousins,98.7,QB,2018,kirkcousins,1166
 Randall Cobb,98.7,WR,2018,randallcobb,928
 Andrew Luck,100.0,QB,2018,andrewluck,1111
 Marlon Mack,100.0,RB,2018,marlonmack,4152
-Aaron Jones r.,101.3,RB,2018,aaronjonesr,
+Aaron Jones,101.3,RB,2018,aaronjones,4199
 Jordy Nelson,103.0,WR,2018,jordynelson,175
 David Johnson,103.3,RB,2018,davidjohnson,2391
 James White,104.7,RB,2018,jameswhite,1848
@@ -486,7 +486,7 @@ Ty Montgomery,130.0,RB,2018,tymontgomery,2399
 Allen Hurns,130.3,WR,2018,allenhurns,1984
 Alex Smith ,133.3,QB,2018,alexsmith,268
 Tyler Eifert ,134.0,TE,2018,tylereifert,1388
-.J. Howard,134.3,TE,2018,jhoward,
+O.J. Howard,134.3,TE,2018,ojhoward,4055
 DJ Moore,135.3,WR,2018,djmoore,4983
 Kenny Golladay,136.0,WR,2018,kennygolladay,4131
 Theo Riddick,136.3,RB,2018,theoriddick,1517
@@ -563,7 +563,7 @@ Taywan Taylor,209.7,WR,2018,taywantaylor,4125
 Ryan Grant ,211.0,WR,2018,ryangrant,2093
 Chris Ivory,212.3,RB,2018,chrisivory,717
 Quincy Enunwa,215.7,WR,2018,quincyenunwa,1854
-Robert Kelley,219.3,RB,2018,robertkelley,
+Rob Kelley,219.3,RB,2018,robkelley,3657
 Baker Mayfield,221.3,QB,2018,bakermayfield,4892
 Sam Darnold,223.7,QB,2018,samdarnold,4943
 Sam Bradford,224.0,QB,2018,sambradford,621
@@ -668,7 +668,7 @@ Equanimeous St. Brown,307.0,WR,2018,equanimeousstbrown,5323
 Justin Jackson,297.0,RB,2018,justinjackson,5131
 Garrett Celek,312.5,TE,2018,garrettcelek,1223
 J.D. McKissic,319.0,RB,2018,jdmckissic,3664
-Kyle Juszczyk,318.0,RB,2018,kylejuszczyk,
+Kyle Juszczyk,318.0,RB,2018,kylejuszczyk,1379
 Teddy Bridgewater,330.0,QB,2018,teddybridgewater,2152
 Chris Herndon,338.5,TE,2018,chrisherndon,5009
 Calvin Johnson,303.0,WR,2018,calvinjohnson,240
@@ -698,7 +698,7 @@ Amara Darboh,355.0,WR,2018,amaradarboh,4139
 Terrance West,356.0,RB,2018,terrancewest,1912
 Jeremy McNichols,357.0,RB,2018,jeremymcnichols,4219
 Jeremy Kerley,358.0,WR,2018,jeremykerley,817
-Chris Thompsons,359.0,WR,2018,christhompsons,
+Chris Thompson,359.0,WR,2018,christhompson,4719
 Deonte Thompson,361.0,WR,2018,deontethompson,1061
 Charcandrick West,362.0,RB,2018,charcandrickwest,2024
 Mike Davis,364.0,RB,2018,mikedavis,2431
@@ -756,12 +756,12 @@ Derek Carrier,428.0,TE,2018,derekcarrier,1718
 Keith Ford,429.0,RB,2018,keithford,5624
 Richard Rodgers,430.0,TE,2018,richardrodgers,2146
 Zach Zenner,431.0,RB,2018,zachzenner,2560
-ArDarius tewart,434.0,WR,2018,ardariustewart,
+ArDarius Stewart,434.0,WR,2018,ardariusstewart,4119
 Kerwynn Williams,435.0,RB,2018,kerwynnwilliams,1441
 DeShone Kizer,436.0,QB,2018,deshonekizer,4026
 Travaris Cadet,437.0,RB,2018,travariscadet,1185
 Trevor Siemian,438.0,QB,2018,trevorsiemian,2549
-Aaron Ripkowski,439.0,RB,2018,aaronripkowski,
+Aaron Ripkowski,439.0,RB,2018,aaronripkowski,2507
 C.J. Fiedorowicz,440.0,TE,2018,cjfiedorowicz,1951
 Chad Beebe,441.0,WR,2018,chadbeebe,5570
 Nick O'Leary,442.0,TE,2018,nickoleary,2495
@@ -789,14 +789,14 @@ C.J. Beathard,464.0,QB,2018,cjbeathard,4127
 A.J. Derby,465.0,TE,2018,ajderby,2503
 Demetrius Harris ,466.0,TE,2018,demetriusharris,1619
 Byron Marshall,468.0,RB,2018,byronmarshall,3491
-Keith Smith,469.0,RB,2018,keithsmith,
+Keith Smith,469.0,RB,2018,keithsmith,2073
 Davis Webb,470.0,QB,2018,daviswebb,4061
 Troy Fumagalli,471.0,TE,2018,troyfumagalli,5092
 Paul Perkins,472.0,RB,2018,paulperkins,3211
 Tion Green,474.0,RB,2018,tiongreen,4596
 Justin Hunter ,475.0,WR,2018,justinhunter,1418
 Zach Pascal,476.0,WR,2018,zachpascal,4319
-Zach Line,477.0,RB,2018,zachline,
+Zach Line,477.0,RB,2018,zachline,1693
 Brett Hundley,478.0,QB,2018,bretthundley,2450
 Josh Malone,479.0,WR,2018,joshmalone,4160
 George Winn,480.0,RB,2018,georgewinn,1681
@@ -978,7 +978,7 @@ Darren Waller,163.3,TE,2019,darrenwaller,2505
 Matthew Stafford,164.3,QB,2019,matthewstafford,421
 Tre'Quan Smith,165.7,WR,2019,trequansmith,5026
 Adam Humphries,171.7,WR,2019,adamhumphries,2822
-Devin Funchess ,173.7,WR,2019,devinfunchess,
+Devin Funchess,173.7,WR,2019,devinfunchess,
 Chris Thompson,174.0,RB,2019,christhompson,1502
 Deebo Samuel Sr.,176.3,WR,2019,deebosamuel,5872
 DeVante Parker,177.0,WR,2019,devanteparker,2319
@@ -993,7 +993,7 @@ C.J. Anderson,183.3,RB,2019,cjanderson,1451
 Nick Foles,184.7,QB,2019,nickfoles,1029
 Noah Fant,184.7,TE,2019,noahfant,5857
 Mohamed Sanu Sr.,185.0,WR,2019,mohamedsanu,1071
-Hollywood Brown,186.3,WR,2019,hollywoodbrown,
+Marquise Brown,186.3,WR,2019,marquisebrown,5848
 N'Keal Harry,187.3,WR,2019,nkealharry,
 Malcolm Brown,188.3,RB,2019,malcolmbrown,2588
 Mike Davis,189.7,RB,2019,mikedavis,2431
@@ -1027,7 +1027,7 @@ Ryan Fitzpatrick,233.0,QB,2019,ryanfitzpatrick,333
 Ted Ginn Jr.,234.3,WR,2019,tedginn,695
 Rex Burkhead,238.3,RB,2019,rexburkhead,1387
 Daniel Jones,239.3,QB,2019,danieljones,5870
-Marqise,241.0,WR,2019,marqise,
+Marqise Lee,241.0,WR,2019,marqiselee,1987
 Robert Foster,241.7,WR,2019,robertfoster,5250
 Irv Smith Jr.,242.7,TE,2019,irvsmith,6126
 Danny Amendola,245.3,WR,2019,dannyamendola,491
@@ -1106,7 +1106,7 @@ Elijah McGuire,400.5,RB,2019,elijahmcguire,4263
 Dez Bryant,446.0,WR,2019,dezbryant,574
 Cody Latimer,460.5,WR,2019,codylatimer,2004
 Jeff Wilson Jr.,377.5,RB,2019,jeffwilson,5284
-Josh liver,468.5,TE,2019,joshliver,
+Josh Oliver,468.5,TE,2019,josholiver,5973
 Josh Doctson,439.5,WR,2019,joshdoctson,3178
 Henry Krieger-Coble,299.0,TE,2019,henrykriegercoble,3485
 DeAndre Washington,423.5,RB,2019,deandrewashington,3300
@@ -1128,7 +1128,7 @@ Chris Ivory,309.0,RB,2019,chrisivory,717
 Karan Higdon,452.0,RB,2019,karanhigdon,5976
 Riley Ridley,480.0,WR,2019,rileyridley,5873
 Richie James Jr.,312.0,WR,2019,richiejames,5137
-Dimitri Flowers,312.0,RB,2019,dimitriflowers,
+Dimitri Flowers,312.0,RB,2019,dimitriflowers,5353
 Keith Ford,313.0,RB,2019,keithford,5624
 LJ Scott,313.0,RB,2019,ljscott,6161
 Paxton Lynch,314.0,QB,2019,paxtonlynch,3170
@@ -1141,7 +1141,7 @@ Colin Kaepernick,317.0,QB,2019,colinkaepernick,980
 Trent Taylor ,448.0,WR,2019,trenttaylor,4218
 Josh Bellamy,318.0,WR,2019,joshbellamy,1312
 Chris Moore,471.5,WR,2019,chrismoore,3269
-Patrick DiMarco,321.0,RB,2019,patrickdimarco,
+Patrick DiMarco,321.0,RB,2019,patrickdimarco,1305
 Tommylee Lewis,322.0,WR,2019,tommyleelewis,3614
 Alize Mack,323.0,TE,2019,alizemack,5975
 Deonte Harty,324.0,WR,2019,deonteharty,6234
@@ -1169,7 +1169,7 @@ Penny Hart,351.0,WR,2019,pennyhart,5902
 Wes Hills,352.0,RB,2019,weshills,6115
 Robert Davis,353.0,WR,2019,robertdavis,4285
 Pierre Garcon,354.0,WR,2019,pierregarcon,269
-James 'Shaughnessy,355.0,TE,2019,jamesshaughnessy,
+James O'Shaughnessy,355.0,TE,2019,jamesoshaughnessy,2476
 Noah Brown,357.0,WR,2019,noahbrown,4234
 Mike Wallace,358.0,WR,2019,mikewallace,365
 Bobo Wilson,359.0,WR,2019,bobowilson,4480
@@ -1187,7 +1187,7 @@ C.J. Conrad,371.0,TE,2019,cjconrad,6501
 Rashad Ross,372.0,WR,2019,rashadross,1724
 Artavis Scott,373.0,WR,2019,artavisscott,4670
 Cam Sims,374.0,WR,2019,camsims,5432
-Danny Vitale,375.0,RB,2019,dannyvitale,
+Dan Vitale,375.0,RB,2019,danvitale,3353
 Cody Kessler,376.0,QB,2019,codykessler,3205
 Charcandrick West,377.0,RB,2019,charcandrickwest,2024
 Ryan Griffin,378.0,QB,2019,ryangriffin,1550
@@ -1214,7 +1214,7 @@ Dillon Mitchell,400.0,WR,2019,dillonmitchell,6047
 Zach Pascal,401.0,WR,2019,zachpascal,4319
 De'Anthony Thomas,402.0,WR,2019,deanthonythomas,2023
 Jeff Driskel,403.0,QB,2019,jeffdriskel,3362
-C.J.,404.0,RB,2019,cj,
+C.J. Ham,404.0,RB,2019,cjham,3832
 Chad Williams,405.0,WR,2019,chadwilliams,4128
 Nathan Peterman,406.0,QB,2019,nathanpeterman,4183
 Jaelen Strong,407.0,WR,2019,jaelenstrong,2375
@@ -1244,7 +1244,7 @@ Cody Core,434.0,WR,2019,codycore,3355
 Virgil Green,435.0,TE,2019,virgilgreen,868
 Taiwan Jones,437.0,RB,2019,taiwanjones,886
 Aldrick Robinson,438.0,WR,2019,aldrickrobinson,919
-James Develin ,439.0,RB,2019,jamesdevelin,
+James Develin,439.0,RB,2019,jamesdevelin,1303
 Darius Jackson,440.0,RB,2019,dariusjackson,3371
 Drew Sample,441.0,TE,2019,drewsample,6001
 Ryan Griffin ,442.0,TE,2019,ryangriffin,1425
@@ -1382,7 +1382,7 @@ Myles Gaskin,650.0,RB,2019,mylesgaskin,5980
 Nick Mullens,652.0,QB,2019,nickmullens,4464
 Chester Rogers ,653.0,WR,2019,chesterrogers,3582
 Devontae Booker,654.0,RB,2019,devontaebooker,3209
-Kyle Juszczyk,655.0,RB,2019,kylejuszczyk,
+Kyle Juszczyk,655.0,RB,2019,kylejuszczyk,1379
 Tim Patrick,657.0,WR,2019,timpatrick,4351
 Tyler Kroft,658.0,TE,2019,tylerkroft,2390
 Jonnu Smith,660.0,TE,2019,jonnusmith,4144
@@ -1423,7 +1423,7 @@ Chris Carson,29.3,RB,2020,chriscarson,4273
 Todd Gurley,32.5,RB,2020,toddgurley,2315
 Allen Robinson,31.5,WR,2020,allenrobinson,1992
 Jonathan Taylor,31.4,RB,2020,jonathantaylor,6813
-dell Beckham Jr.,34.4,WR,2020,dellbeckham,
+Odell Beckham,34.4,WR,2020,odellbeckham,2078
 Melvin Gordon,36.9,RB,2020,melvingordon,2320
 Le'Veon Bell,39.3,RB,2020,leveonbell,1408
 David Johnson,38.0,RB,2020,davidjohnson,2391
@@ -1562,7 +1562,7 @@ Joshua Kelley,173.3,RB,2020,joshuakelley,7045
 Teddy Bridgewater,172.4,QB,2020,teddybridgewater,2152
 Irv Smith Jr.,174.1,TE,2020,irvsmith,6126
 Darrel Williams,176.7,RB,2020,darrelwilliams,5549
-.J. Howard,178.5,TE,2020,jhoward,
+O.J. Howard,178.5,TE,2020,ojhoward,4055
 Derek Carr,183.0,QB,2020,derekcarr,2028
 Hunter Renfrow,181.2,WR,2020,hunterrenfrow,5955
 Adrian Peterson,178.5,RB,2020,adrianpeterson,184
@@ -1700,7 +1700,7 @@ Rashard Higgins,278.9,WR,2020,rashardhiggins,3328
 Keelan Cole Sr.,343.0,WR,2020,keelancole,4622
 Keke Coutee,279.9,WR,2020,kekecoutee,5007
 Ryan Griffin,280.5,TE,2020,ryangriffin,1425
-Albert kwuegbunam Jr.,281.0,TE,2020,albertkwuegbunam,
+Albert Okwuegbunam,281.0,TE,2020,albertokwuegbunam,6843
 JaMycal Hasty ,347.0,RB,2020,jamycalhasty,6996
 Jeff Wilson Jr.,348.0,RB,2020,jeffwilson,5284
 KJ Hill Jr.,282.5,WR,2020,kjhill,6866
@@ -1898,7 +1898,7 @@ Giovani Bernard,165.1,RB,2021,giovanibernard,1386
 Sterling Shepard ,156.0,WR,2021,sterlingshepard,3200
 Austin Hooper,168.0,TE,2021,austinhooper,3202
 Ryan Fitzpatrick ,160.0,QB,2021,ryanfitzpatrick,333
-Kenneth Gainwell,162.5,RB,2021,kennethgainwell,
+Kenny Gainwell,162.5,RB,2021,kennygainwell,7567
 Carson Wentz,163.5,QB,2021,carsonwentz,3161
 Latavius Murray,152.9,RB,2021,lataviusmurray,1476
 Terrace Marshall Jr.,152.6,WR,2021,terracemarshall,7565
@@ -2093,12 +2093,12 @@ Trent Sherfield Sr.,384.0,WR,2021,trentsherfield,5154
 Mohamed Sanu Sr.,385.0,WR,2021,mohamedsanu,1071
 Peyton Barber,386.0,RB,2021,peytonbarber,3594
 Brevin Jordan,387.0,TE,2021,brevinjordan,7568
-Patrick Ricard,388.0,RB,2021,patrickricard,
+Patrick Ricard,388.0,RB,2021,patrickricard,4353
 Tyler Ervin,389.0,RB,2021,tylerervin,3280
 Dede Westbrook,390.0,WR,2021,dedewestbrook,4146
 Devin Asiasi,391.0,TE,2021,devinasiasi,6956
 Chad Henne,392.0,QB,2021,chadhenne,89
-Alex Armah Jr.,393.0,RB,2021,alexarmah,
+Alex Armah,393.0,RB,2021,alexarmah,4226
 Greg Ward,394.0,WR,2021,gregward,6744
 Mike Glennon,395.0,QB,2021,mikeglennon,1559
 Cedrick Wilson Jr.,396.0,WR,2021,cedrickwilson,5113
@@ -2229,7 +2229,7 @@ Tua Tagovailoa,121.3,QB,2022,tuatagovailoa,6768
 Michael Carter,122.8,RB,2022,michaelcarter,7607
 Pat Freiermuth,123.0,TE,2022,patfreiermuth,7600
 Trevor Lawrence,125.8,QB,2022,trevorlawrence,7523
-Kenneth Gainwell,128.0,RB,2022,kennethgainwell,
+Kenny Gainwell,128.0,RB,2022,kennygainwell,7567
 Russell Gage Jr.,129.8,WR,2022,russellgage,5110
 Michael Gallup,130.5,WR,2022,michaelgallup,5038
 Rachaad White,130.5,RB,2022,rachaadwhite,8136
@@ -2471,7 +2471,7 @@ Phillip Dorsett II,366.0,WR,2022,phillipdorsett,2334
 Taiwan Jones,349.0,RB,2022,taiwanjones,886
 Mataeo Durant,349.0,RB,2022,mataeodurant,8233
 Deon Jackson,350.0,RB,2022,deonjackson,7551
-Chigoziem Okonkwo,352.0,TE,2022,chigoziemokonkwo,
+Chig Okonkwo,352.0,TE,2022,chigokonkwo,8210
 Robert Griffin,353.0,QB,2022,robertgriffin,1169
 Emmanuel Sanders,354.0,WR,2022,emmanuelsanders,538
 Chris Oladokun,355.0,QB,2022,chrisoladokun,8413
@@ -2534,7 +2534,7 @@ Stanley Morgan Jr.,410.0,WR,2022,stanleymorgan,6069
 Greg Ward,411.0,WR,2022,gregward,6744
 Jermar Jefferson,411.5,RB,2022,jermarjefferson,7599
 Quintez Cephus,412.0,WR,2022,quintezcephus,6895
-Kyle Juszczyk,413.0,RB,2022,kylejuszczyk,
+Kyle Juszczyk,413.0,RB,2022,kylejuszczyk,1379
 Justyn Ross ,414.0,WR,2022,justynross,8140
 Keke Coutee,415.0,WR,2022,kekecoutee,5007
 Jordan Akins,416.0,TE,2022,jordanakins,5032
@@ -2649,7 +2649,7 @@ Josh Jacobs,23.3,RB,2023,joshjacobs,5850
 Tyler Higbee,115.0,TE,2023,tylerhigbee,3271
 Dalton Schultz,115.3,TE,2023,daltonschultz,5001
 Calvin Ridley,29.0,WR,2023,calvinridley,4981
-Kenneth Gainwell,116.0,RB,2023,kennethgainwell,
+Kenny Gainwell,116.0,RB,2023,kennygainwell,7567
 Tee Higgins,29.7,WR,2023,teehiggins,6801
 Rhamondre Stevenson,30.3,RB,2023,rhamondrestevenson,7611
 Brock Purdy,116.8,QB,2023,brockpurdy,8183
@@ -2734,7 +2734,7 @@ Juwan Johnson,138.7,TE,2023,juwanjohnson,7002
 Ezekiel Elliott,139.0,RB,2023,ezekielelliott,3164
 Jayden Reed,140.0,WR,2023,jaydenreed,10222
 Darnell Mooney,140.0,WR,2023,darnellmooney,7090
-Chigoziem Okonkwo,142.7,TE,2023,chigoziemokonkwo,
+Chig Okonkwo,142.7,TE,2023,chigokonkwo,8210
 Cole Kmet,142.7,TE,2023,colekmet,6826
 Jerome Ford,143.0,RB,2023,jeromeford,8143
 Roschon Johnson,145.3,RB,2023,roschonjohnson,10235
@@ -2919,11 +2919,11 @@ Ronnie Bell,315.0,WR,2023,ronniebell,10221
 Ross Dwelley,316.0,TE,2023,rossdwelley,5285
 Kenny McIntosh,346.0,RB,2023,kennymcintosh,10216
 Corey Clement,317.0,RB,2023,coreyclement,4651
-Patrick Ricard,318.0,RB,2023,patrickricard,
+Patrick Ricard,318.0,RB,2023,patrickricard,4353
 Trenton Irwin,347.0,WR,2023,trentonirwin,6598
 Jamal Agnew,320.0,WR,2023,jamalagnew,4198
 Derius Davis,322.0,WR,2023,deriusdavis,10234
-Kyle Juszczyk,323.0,RB,2023,kylejuszczyk,
+Kyle Juszczyk,323.0,RB,2023,kylejuszczyk,1379
 Isaiah McKenzie,349.5,WR,2023,isaiahmckenzie,4197
 Donald Parham Jr.,349.5,TE,2023,donaldparham,6074
 Connor Heyward,326.0,TE,2023,connorheyward,8181
@@ -2969,7 +2969,7 @@ Josh Oliver,361.0,TE,2023,josholiver,5973
 Jeremy Ruckert,394.5,TE,2023,jeremyruckert,8145
 David Bell,362.0,WR,2023,davidbell,8118
 Elijah Dotson,362.0,RB,2023,elijahdotson,11114
-Josh,363.0,WR,2023,josh,
+Josh Ali,363.0,WR,2023,joshali,8931
 Brandon Johnson,364.0,WR,2023,brandonjohnson,8756
 Tyler Huntley,365.0,QB,2023,tylerhuntley,7083
 Robbie Chosen,366.0,WR,2023,robbiechosen,3423
@@ -3008,7 +3008,7 @@ Will Dissly,407.0,TE,2023,willdissly,5010
 Chris Moore,410.0,WR,2023,chrismoore,3269
 Charlie Kolar,411.0,TE,2023,charliekolar,8127
 Drew Sample,413.0,TE,2023,drewsample,6001
-Bam Knight,414.0,RB,2023,bamknight,
+Zonovan Knight,414.0,RB,2023,zonovanknight,8122
 Jarrett Stidham,415.0,QB,2023,jarrettstidham,6136
 Teddy Bridgewater,416.0,QB,2023,teddybridgewater,2152
 Nick Mullens,417.0,QB,2023,nickmullens,4464
@@ -3016,7 +3016,7 @@ Jake Browning,418.0,QB,2023,jakebrowning,6111
 Drew Lock,421.0,QB,2023,drewlock,5854
 Cooper Rush,422.0,QB,2023,cooperrush,4574
 Patrick Taylor Jr.,423.0,RB,2023,patricktaylor,6963
-Hunter Luepke,424.0,RB,2023,hunterluepke,
+Hunter Luepke,424.0,RB,2023,hunterluepke,11510
 Tre' McKitty,425.0,TE,2023,tremckitty,7554
 Velus Jones Jr.,426.0,WR,2023,velusjones,8223
 Travis Vokolek,427.0,TE,2023,travisvokolek,11381
@@ -3027,13 +3027,13 @@ Austin Watkins Jr.,433.0,WR,2023,austinwatkins,7579
 D'Eriq King,434.0,QB,2023,deriqking,8199
 Jalen Brooks,435.0,WR,2023,jalenbrooks,11034
 T.Y. Hilton,436.0,WR,2023,tyhilton,1110
-Chandler,437.0,RB,2023,chandler,
+Chandler Cox,437.0,RB,2023,chandlercox,6298
 Josh Doctson,439.0,WR,2023,joshdoctson,3178
 Luke Farrell,440.0,TE,2023,lukefarrell,7842
 Andy Isabella,442.0,WR,2023,andyisabella,5915
 ZaQuandre White,443.0,RB,2023,zaquandrewhite,8173
 Tay Martin,444.0,WR,2023,taymartin,8250
-Alec Ingold,445.0,RB,2023,alecingold,
+Alec Ingold,445.0,RB,2023,alecingold,6109
 Antonio Brown,446.0,WR,2023,antoniobrown,536
 Christian McCaffrey,1.0,RB,2024,christianmccaffrey,4034
 CeeDee Lamb,2.0,WR,2024,ceedeelamb,6786
@@ -3228,7 +3228,7 @@ Greg Dortch,196.0,WR,2024,gregdortch,5970
 Juwan Johnson,196.0,TE,2024,juwanjohnson,7002
 Jermaine Burton,196.3,WR,2024,jermaineburton,11640
 Ben Sinnott,196.8,TE,2024,bensinnott,11596
-Chigoziem Okonkwo,197.5,TE,2024,chigoziemokonkwo,
+Chig Okonkwo,197.5,TE,2024,chigokonkwo,8210
 Justin Fields,199.0,QB,2024,justinfields,7591
 Drake Maye,199.0,QB,2024,drakemaye,11564
 Luke McCaffrey,201.3,WR,2024,lukemccaffrey,11650
@@ -3256,7 +3256,7 @@ Roman Wilson,228.5,WR,2024,romanwilson,11630
 Darius Slayton,229.5,WR,2024,dariusslayton,6149
 Ricky Pearsall,199.0,WR,2024,rickypearsall,11638
 Keaton Mitchell,240.0,RB,2024,keatonmitchell,9511
-Kenneth Gainwell,241.5,RB,2024,kennethgainwell,
+Kenny Gainwell,241.5,RB,2024,kennygainwell,7567
 Dawson Knox,243.8,TE,2024,dawsonknox,5906
 Clyde Edwards-Helaire,248.3,RB,2024,clydeedwardshelaire,6820
 Kendre Miller,214.3,RB,2024,kendremiller,9757
@@ -3422,7 +3422,7 @@ Elijah Higgins,371.0,TE,2024,elijahhiggins,10231
 Craig Reynolds,372.0,RB,2024,craigreynolds,6659
 David Bell ,373.0,WR,2024,davidbell,8118
 Chris Moore,374.0,WR,2024,chrismoore,3269
-Kyle Juszczyk,375.0,RB,2024,kylejuszczyk,
+Kyle Juszczyk,375.0,RB,2024,kylejuszczyk,1379
 Brevin Jordan,376.0,TE,2024,brevinjordan,7568
 Dallin Holker,377.0,TE,2024,dallinholker,11606
 Kayshon Boutte,378.0,WR,2024,kayshonboutte,9504
@@ -3456,7 +3456,7 @@ Tyreik McAllister,408.0,RB,2024,tyreikmcallister,8749
 Terrace Marshall Jr.,409.0,WR,2024,terracemarshall,7565
 Nick Foles,410.0,QB,2024,nickfoles,1029
 Marquise Goodwin,411.0,WR,2024,marquisegoodwin,1346
-Jakob Johnson,414.0,RB,2024,jakobjohnson,
+Jakob Johnson,414.0,RB,2024,jakobjohnson,6202
 Julian Hill,415.0,TE,2024,julianhill,11371
 Jalen Coker,416.0,WR,2024,jalencoker,11646
 KJ Hamler,417.0,WR,2024,kjhamler,6805
@@ -3633,7 +3633,7 @@ Xavier Legette,159.6,WR,2025,xavierlegette,11626
 Tyler Allgeier,160.2,RB,2025,tylerallgeier,8132
 Adam Thielen,161.0,WR,2025,adamthielen,1689
 Matthew Stafford,166.4,QB,2025,matthewstafford,421
-Chigoziem Okonkwo,168.0,TE,2025,chigoziemokonkwo,
+Chig Okonkwo,168.0,TE,2025,chigokonkwo,8210
 Sam Darnold,168.4,QB,2025,samdarnold,4943
 Rico Dowdle,169.0,RB,2025,ricodowdle,7021
 Dont'e Thornton Jr.,169.4,WR,2025,dontethornton,12541
@@ -3716,7 +3716,7 @@ Olamide Zaccheaus,263.8,WR,2025,olamidezaccheaus,6271
 Jalen Tolbert,264.5,WR,2025,jalentolbert,8117
 Tyler Conklin,304.4,TE,2025,tylerconklin,5133
 Jaylin Lane,269.3,WR,2025,jaylinlane,12641
-Kenneth Gainwell,270.3,RB,2025,kennethgainwell,
+Kenny Gainwell,270.3,RB,2025,kennygainwell,7567
 Jalen Royals,272.3,WR,2025,jalenroyals,12505
 KeAndre Lambert-Smith,272.5,WR,2025,keandrelambertsmith,12670
 Tre Tucker,273.0,WR,2025,tretucker,10213
@@ -3799,7 +3799,7 @@ LaJohntay Wester,306.5,WR,2025,lajohntaywester,12699
 Diontae Johnson,354.3,WR,2025,diontaejohnson,5937
 Elijah Higgins,356.0,TE,2025,elijahhiggins,10231
 Jeremy McNichols,309.5,RB,2025,jeremymcnichols,4219
-Kyle Juszczyk,310.0,RB,2025,kylejuszczyk,
+Kyle Juszczyk,310.0,RB,2025,kylejuszczyk,1379
 Joe Milton III,358.0,QB,2025,joemilton,11557
 Zamir White,315.0,RB,2025,zamirwhite,8139
 Tyrell Shavers,317.0,WR,2025,tyrellshavers,11377
@@ -3905,7 +3905,7 @@ Adam Trautman,367.0,TE,2025,adamtrautman,6869
 Tylan Wallace,368.0,WR,2025,tylanwallace,7595
 Ja'Corey Brooks,372.0,WR,2025,jacoreybrooks,12532
 Joshua Dobbs,411.0,QB,2025,joshuadobbs,4179
-Patrick Ricard,374.0,RB,2025,patrickricard,
+Patrick Ricard,374.0,RB,2025,patrickricard,4353
 Tyrod Taylor,375.0,QB,2025,tyrodtaylor,827
 DeAndre Carter,375.0,WR,2025,deandrecarter,2750
 Charlie Kolar,377.0,TE,2025,charliekolar,8127
@@ -3937,7 +3937,7 @@ Michael Gallup,418.0,WR,2025,michaelgallup,5038
 Trey Palmer,419.0,WR,2025,treypalmer,9492
 Trent Sherfield Sr.,434.5,WR,2025,trentsherfield,5154
 Dylan Laube,420.0,RB,2025,dylanlaube,11574
-Hunter Luepke,421.0,RB,2025,hunterluepke,
+Hunter Luepke,421.0,RB,2025,hunterluepke,11510
 Tucker Fisk,423.0,TE,2025,tuckerfisk,8885
 Eric Gray,424.0,RB,2025,ericgray,10223
 Lucas Krull,426.0,TE,2025,lucaskrull,8249

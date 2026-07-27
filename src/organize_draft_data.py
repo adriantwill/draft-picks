@@ -42,6 +42,12 @@ def draft_impact(draft: Draft) -> Draft:
         for matchup in matchups:
             print(matchup["players_points"])
             roster = matchup["roster_id"]
+            if roster > draft["teams"]:
+                with open("bad_drafts.txt", "w") as f:
+                    f.write(
+                        f"https://api.sleeper.app/v1/league/{draft['league_id']}/matchups/{i}"
+                    )
+                continue
             roster_list = [
                 pick["player_id"]
                 for pick in draft["picks"]

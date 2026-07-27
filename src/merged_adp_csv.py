@@ -38,6 +38,7 @@ def name_to_id(df: pd.DataFrame) -> pd.DataFrame:
         subset=["search_full_name", "position"],
         keep="first",
     )
+    players.loc[players["position"] == "FB", "position"] = "RB"
     df["search_full_name"] = df["Player"].apply(normalize_player_name)
     df = df.merge(
         players[["search_full_name", "position", "player_id"]],
@@ -80,9 +81,7 @@ def merged_adp(output_csv_path: Path):
         adp = pd.read_csv(
             f"{ADP_SCRAPE_DIR}/FantasyPros_{2017 + i}_Overall_ADP_Rankings.csv",
         )
-        adp = filter_adp(
-            adp, i if output_csv_path == ADP_WITH_FINISH_CSV_PATH else 0
-        )
+        adp = filter_adp(adp, i if output_csv_path == ADP_WITH_FINISH_CSV_PATH else 0)
         adp["year"] = 2017 + i
         adp_finish = (
             adp if adp_finish.empty else pd.concat([adp_finish, adp], ignore_index=True)

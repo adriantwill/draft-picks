@@ -262,6 +262,10 @@ Always store raw API responses or raw normalized tables before cleaning. If a fi
 
 ## Current Progress Snapshot
 
+### Final project result — 2026-07-27
+
+The retained implementation is `main.py`: Ridge regression with leakage-safe historical player features produced a held-out MSE of `0.34365873544322756` for `mean_drafted_starter_points_z`. This is about 2% better than the training-mean baseline of roughly `0.35`, showing a small but honest predictive improvement. Broader experiments did not produce a stable score below `0.300`; ADP already captured most predictable player value, while injuries, season randomness, correlated team labels, and missing counterfactual outcomes limited the remaining signal. The strongest resume takeaway is the end-to-end construction of a real sports-data pipeline, time-aware feature engineering and validation, and choosing a modest generalizable model over a better-looking overfit result.
+
 ### Completed
 
 - Project files now use paths rooted at the repository and separate crawl, scrape, and clean data directories.
