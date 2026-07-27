@@ -1,5 +1,4 @@
 import json
-from collections import deque
 from typing import Any
 
 import numpy as np
@@ -31,17 +30,14 @@ def train_table() -> list[dict[str, Any]]:
         team_pos_count = np.zeros((4, draft["teams"]))
         merged_year = merged.loc[merged["year"] == int(draft["season"])]
         merged_year = merged_year.sort_values("AVG")
-
-        qb_list = deque(merged_year[merged_year["position"] == "QB"]["AVG"].to_list())
-        wr_list = deque(
-            merged_year[merged_year["position"] == "WR"]["position"].to_list()
-        )
-        rb_list = deque(
-            merged_year[merged_year["position"] == "RB"]["position"].to_list()
-        )
-        te_list = deque(
-            merged_year[merged_year["position"] == "TE"]["position"].to_list()
-        )
+        qb_list = merged_year.loc[merged_year["position"] == "QB"]
+        qb_list = qb_list.set_index("player_id")["AVG"].to_dict()
+        rb_list = merged_year.loc[merged_year["position"] == "RB"]
+        rb_list = rb_list.set_index("player_id")["AVG"].to_dict()
+        wr_list = merged_year.loc[merged_year["position"] == "WR"]
+        wr_list = wr_list.set_index("player_id")["AVG"].to_dict()
+        te_list = merged_year.loc[merged_year["position"] == "TE"]
+        te_list = te_list.set_index("player_id")["AVG"].to_dict()
         position_lists = {"QB": qb_list, "WR": wr_list, "RB": rb_list, "TE": te_list}
         # create a deque of qbs and pop each time one is taken
         for pick in draft["picks"]:
@@ -52,7 +48,8 @@ def train_table() -> list[dict[str, Any]]:
             row["is_rb"] = 1 if pick["player_position"] == "RB" else 0
             row["is_wr"] = 1 if pick["player_position"] == "WR" else 0
             row["is_te"] = 1 if pick["player_position"] == "TE" else 0
-            position_lists[pick["player_position"]].popleft()
+            if pick["player_id"] in position_lists[pick["player_position"]]:
+                del position_lists[pick["player_position"]][pick["player_id"]]
             row["my_qb_picked"] = int(team_pos_count[0][pick["roster_id"] - 1])
             row["my_rb_picked"] = int(team_pos_count[1][pick["roster_id"] - 1])
             row["my_wr_picked"] = int(team_pos_count[2][pick["roster_id"] - 1])
@@ -62,30 +59,14 @@ def train_table() -> list[dict[str, Any]]:
             row["total_wr_picked"] = int(sum(team_pos_count[2]))
             row["total_te_picked"] = int(sum(team_pos_count[3]))
 
-            row["next_best_qb"] = merged_year[merged_year["position"] == "QB"].iloc[0][
-                "AVG"
-            ]
-            row["next_best_rb"] = merged_year[merged_year["position"] == "RB"].iloc[0][
-                "AVG"
-            ]
-            row["next_best_wr"] = merged_year[merged_year["position"] == "WR"].iloc[0][
-                "AVG"
-            ]
-            row["next_best_te"] = merged_year[merged_year["position"] == "TE"].iloc[0][
-                "AVG"
-            ]
-            row["second_best_qb"] = merged_year[merged_year["position"] == "QB"].iloc[
-                1
-            ]["AVG"]
-            row["second_best_rb"] = merged_year[merged_year["position"] == "RB"].iloc[
-                1
-            ]["AVG"]
-            row["second_best_wr"] = merged_year[merged_year["position"] == "WR"].iloc[
-                1
-            ]["AVG"]
-            row["second_best_te"] = merged_year[merged_year["position"] == "TE"].iloc[
-                1
-            ]["AVG"]
+            row["next_best_qb"] = list(qb_list.values())[0]
+            row["next_best_rb"] = list(rb_list.values())[0]
+            row["next_best_wr"] = list(wr_list.values())[0]
+            row["next_best_te"] = list(te_list.values())[0]
+            row["second_best_qb"] = list(qb_list.values())[1]
+            row["second_best_rb"] = list(rb_list.values())[1]
+            row["second_best_wr"] = list(wr_list.values())[1]
+            row["second_best_te"] = list(te_list.values())[1]
             row["wr_per_team"] = sum(team_pos_count[2]) / draft["teams"]
             row["wr_picked_normalized"] = (
                 0
