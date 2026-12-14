@@ -99,18 +99,21 @@ def train_table() -> list[dict[str, Any]]:
                 else sum(team_pos_count[3]) / (row["pick_no"] - 1)
             )
 
-            row["target_score"] = draft["team_player_impact"][pick["roster_id"] - 1]
+            row["target_score"] = draft["player_impact"].get(pick["player_id"], 0)
             row["weekly_z"] = draft["total_weekly_z"][pick["roster_id"] - 1]
             row["start_ratio"] = draft["total_start_ratio"][pick["roster_id"] - 1]
             row["mean_drafted_starter_points_z"] = draft[
                 "mean_drafted_starter_points_z"
             ][pick["roster_id"] - 1]
-            if pd.isna(row["mean_drafted_starter_points_z"]):
-                print(draft)
-                continue
+            # if pd.isna(row["mean_drafted_starter_points_z"]):
+            #     print(draft)
+            #     continue
             team_pos_count[pos_to_num[pick["player_position"]]][
                 pick["roster_id"] - 1
             ] += 1
+            if pd.isna(row["target_score"]):
+                print(draft)
+                continue
             if pick["adp"]:
                 row["pos_gap"] = (
                     row[f"next_best_{pick['player_position'].lower()}"] - pick["adp"]
@@ -128,13 +131,13 @@ def train_model():
             ", "
         )
     ]
-    y_train = train["mean_drafted_starter_points_z"]
+    y_train = train["target_score"]
     X_test = test[
         "pick_no, round, draft_slot, adp, overall_rank, pos_rank, team_count, is_qb, is_rb, is_wr, is_te, my_qb_picked, my_rb_picked, my_wr_picked, my_te_picked, total_qb_picked, total_rb_picked, total_wr_picked, total_te_picked, next_best_qb, next_best_rb, next_best_wr, next_best_te, second_best_qb, second_best_rb, second_best_wr, second_best_te, pos_gap, wr_per_team, wr_picked_normalized, rb_per_team, rb_picked_normalized, qb_per_team, qb_picked_normalized, te_per_team, te_picked_normalized".split(
             ", "
         )
     ]
-    y_test = test["mean_drafted_starter_points_z"]
+    y_test = test["target_score"]
     model = Ridge(alpha=10_000.0).fit(X_train, y_train)
     estimate = model.predict(X_test)
 

@@ -1,4 +1,15 @@
-.DS_Store
-__pycache__
-*.~lock*
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
 .venv
+
+# Extras
+*.~lock*
+data/clean/drafts_metadata.json
+*.joblib
